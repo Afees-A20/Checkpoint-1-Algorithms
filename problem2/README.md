@@ -13,3 +13,5 @@
 
 ## Files
 - `dot_product_algorithm.txt` – contains pseudocode for procedure, orthogonality check, and function version.
+(This README describes Problem 2 only.)
+
