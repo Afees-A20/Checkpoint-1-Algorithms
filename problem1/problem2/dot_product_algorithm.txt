@@ -1,0 +1,79 @@
+Procedure: dot_product(v1[ ], v2[ ], n, ps)
+Input:
+- v1[ ], v2[ ] : arrays of size n
+- n : number of elements
+Output:
+- ps : scalar dot product
+
+Begin
+    ps ← 0
+    For i ← 0 to n − 1
+        ps ← ps + v1[i] * v2[i]
+    End For
+End Procedure
+
+Procedure: dot_product(v1[ ], v2[ ], n, ps)
+Input:
+- v1[ ], v2[ ] : arrays of size n
+- n : number of elements
+Output:
+- ps : scalar dot product
+
+Begin
+    ps ← 0
+    For i ← 0 to n − 1
+        ps ← ps + v1[i] * v2[i]
+    End For
+End Procedure
+
+Orthogonality Check Using Procedure
+
+Algorithm: Check Orthogonality for n Pairs
+Input:
+- vectors1[ ][ ] : array of vectors
+- vectors2[ ][ ] : array of vectors
+- m : number of vector pairs
+Output:
+- Print if each pair is orthogonal or not
+
+Begin
+    For k ← 0 to m − 1
+        Call dot_product(vectors1[k], vectors2[k], n, ps)
+        If ps = 0 Then
+            Print "Pair ", k, " is orthogonal"
+        Else
+            Print "Pair ", k, " is not orthogonal"
+        End If
+    End For
+End
+
+dot product as function
+
+Function: dot_product_function(v1[ ], v2[ ], n) → returns scalar
+Input:
+- v1[ ], v2[ ] : arrays of size n
+- n : number of elements
+Output:
+- Returns the scalar dot product
+
+Begin
+    ps ← 0
+    For i ← 0 to n − 1
+        ps ← ps + v1[i] * v2[i]
+    End For
+    Return ps
+End Function
+
+Orthogonality Check Using Function
+
+Algorithm: Check Orthogonality Using Function
+Begin
+    For k ← 0 to m − 1
+        ps ← dot_product_function(vectors1[k], vectors2[k], n)
+        If ps = 0 Then
+            Print "Pair ", k, " is orthogonal"
+        Else
+            Print "Pair ", k, " is not orthogonal"
+        End If
+    End For
+End
