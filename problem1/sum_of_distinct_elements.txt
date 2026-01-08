@@ -1,0 +1,40 @@
+Algorithm: Sum of Distinct Elements Using Arrays
+
+Input:
+- set1[ ] : first array of integers
+- set2[ ] : second array of integers
+
+Output:
+- sum : sum of elements that appear in only one of the two sets
+
+Begin
+    sum ← 0
+
+    // Check elements of set1 against set2
+    For i ← 0 to length(set1) − 1
+        found ← false
+        For j ← 0 to length(set2) − 1
+            If set1[i] = set2[j] Then
+                found ← true
+            End If
+        End For
+        If found = false Then
+            sum ← sum + set1[i]
+        End If
+    End For
+
+    // Check elements of set2 against set1
+    For i ← 0 to length(set2) − 1
+        found ← false
+        For j ← 0 to length(set1) − 1
+            If set2[i] = set1[j] Then
+                found ← true
+            End If
+        End For
+        If found = false Then
+            sum ← sum + set2[i]
+        End If
+    End For
+
+    Print sum
+End
